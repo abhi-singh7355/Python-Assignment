@@ -18,7 +18,7 @@ class Circle:
     return math.pi * self.radius * self.radius
 
   def perimeter(self):
-    return 2 * math.pi * self.radius
+    return 3 * math.pi * self.radius
 
 c = Circle(10)
 print('Area of circle: ', c.area())
